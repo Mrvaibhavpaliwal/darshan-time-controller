@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-26T18:55:00Z",
+  "templates": [
+    {
+      "id": "cover_new",
+      "name": "पेज 1 — मुख्य कवर",
+      "filenameSlug": "Shrinathji-Cover",
+      "file": "templates/cover.png",
+      "enabled": true,
+      "builtin": true,
+      "width": 507,
+      "height": 1014
+    },
+    {
+      "id": "info1_new",
+      "name": "पेज 2 — जानकारी (₹350 / प्रीतम पॉल)",
+      "filenameSlug": "Shrinathji-Information-1",
+      "file": "templates/info1.png",
+      "enabled": true,
+      "builtin": true,
+      "width": 512,
+      "height": 1024
+    },
+    {
+      "id": "info2_new",
+      "name": "पेज 3 — जानकारी (दर्शन नियम व VIP)",
+      "filenameSlug": "Shrinathji-Information-2",
+      "file": "templates/info2.png",
+      "enabled": true,
+      "builtin": true,
+      "width": 512,
+      "height": 1024
+    },
+    {
+      "id": "info3_new",
+      "name": "पेज 4 — जानकारी (सेवा व मोबाइल काउंटर)",
+      "filenameSlug": "Shrinathji-Information-3",
+      "file": "templates/info3.png",
+      "enabled": true,
+      "builtin": true,
+      "width": 512,
+      "height": 1024
+    },
+    {
+      "id": "cyber1_new",
+      "name": "पेज 5 — साइबर सुरक्षा (फ्री Wi-Fi)",
+      "filenameSlug": "Cyber-Security-WiFi",
+      "file": "templates/cyber1.png",
+      "enabled": true,
+      "builtin": true,
+      "width": 512,
+      "height": 1024
+    },
+    {
+      "id": "cyber2_new",
+      "name": "पेज 6 — साइबर सुरक्षा (सोशल मीडिया)",
+      "filenameSlug": "Cyber-Security-Social-Media",
+      "file": "templates/cyber2.png",
+      "enabled": true,
+      "builtin": true,
+      "width": 512,
+      "height": 1024
+    },
+    {
+      "id": "cyber3_new",
+      "name": "पेज 7 — साइबर सुरक्षा (रिपोर्ट 1930)",
+      "filenameSlug": "Cyber-Security-1930",
+      "file": "templates/cyber3.png",
+      "enabled": true,
+      "builtin": true,
+      "width": 512,
+      "height": 1024
+    },
+    {
+      "id": "info4_new",
+      "name": "पेज 8 — जानकारी (फर्जी VIP पास सावधानी)",
+      "filenameSlug": "Shrinathji-Information-4",
+      "file": "templates/info4.png",
+      "enabled": true,
+      "builtin": true,
+      "width": 512,
+      "height": 1024
+    },
+    {
+      "id": "welcome_new",
+      "name": "पेज 9 — स्वागत पेज",
+      "filenameSlug": "Shrinathji-Welcome",
+      "file": "templates/welcome.png",
+      "enabled": true,
+      "builtin": true,
+      "width": 512,
+      "height": 1024
+    }
+  ]
+}
