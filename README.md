@@ -14,7 +14,7 @@ Single-page LED screen poster & MP4 video generator for Shrinathji Temple darsha
 ## Saving Future Templates Across All Devices
 1. **Automatic GitHub Sync (Recommended — free, no server needed)**
    - Create a **Fine-Grained Personal Access Token** in GitHub Settings → Developer settings → Personal access tokens → Fine-grained tokens.
-   - Select **only** `Mrvaibhavpaliwal/shrinathji-darshan-controller` with **Contents: Read and write** permission.
+   - Select **only** `Mrvaibhavpaliwal/darshan-time-controller` with **Contents: Read and write** permission.
    - Open **टेम्पलेट** tab → **⚙ सिंक सेटिंग्स** → paste the token and tap **सेव करें** (stored **only** in that browser's `localStorage`; never committed to GitHub).
    - Whenever you add/reorder/rename/hide templates, tap **☁ सभी डिवाइस पर सेव करें**. All other devices automatically load the updated `series.json` and new images within ~30–60 seconds (or via **↻ रिफ्रेश**).
    - Viewing devices (like your father's phone) **do not need any token**.
